@@ -30,3 +30,27 @@ coordination/
 memory/
 .roomodes
 CLAUDE*
+
+# Local runtime credentials and generated caches
+.env
+.env.*
+!.env.example
+!.env.*.example
+auth.json
+local.settings.json
+private.key
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+gcs-key.json
+__pycache__/
+*.py[cod]
+.next/
+.turbo/
+.cache/
+node_modules/
+.venv/
+venv/
+*.env
+*.tsbuildinfo
